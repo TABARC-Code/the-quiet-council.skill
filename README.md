@@ -1,0 +1,1 @@
+# the-quiet-council.skill
