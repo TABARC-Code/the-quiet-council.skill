@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.mm-bak
+*.mm-new
+output/
+session-log.md
